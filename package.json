@@ -1,0 +1,20 @@
+{
+  "name": "node-js",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/dgebara00/node-learning#readme",
+  "bugs": {
+    "url": "https://github.com/dgebara00/node-learning/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dgebara00/node-learning.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
